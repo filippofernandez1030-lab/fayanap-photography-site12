@@ -95,42 +95,51 @@ h1 em, h2 em { font-style: italic; color: var(--accent); }
 .nav-toggle[aria-expanded="true"] span:first-child { top: 1.25rem; transform: rotate(45deg); }
 .nav-toggle[aria-expanded="true"] span:last-child { top: 1.25rem; transform: rotate(-45deg); }
 
-/* ---------- Portada: titular editorial + banda de fotos ---------- */
+/* ---------- Portada: titular + collage ---------- */
 .hero {
   position: relative;
   min-height: 100svh;
-  display: flex; flex-direction: column; justify-content: center;
-  gap: clamp(2.5rem, 6vh, 4.5rem);
-  padding: clamp(7rem, 14vh, 9rem) 0 clamp(2.5rem, 6vh, 4rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5rem);
+  padding: clamp(6.5rem, 13vh, 8rem) var(--pad) clamp(2.5rem, 6vh, 4rem);
   overflow: hidden;
 }
-.hero-copy {
+.hero-copy { order: -1; }
+.hero-copy .kicker { margin-bottom: 1.5rem; }
+.hero h1 { font-size: clamp(2.8rem, 5.4vw, 5.6rem); }
+.hero-desc { font-size: clamp(1rem, 1.3vw, 1.15rem); color: rgba(244, 239, 231, .72); max-width: 36ch; margin: 1.75rem 0 2.25rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+
+.collage {
   display: grid;
-  order: -1;
-  grid-template-columns: minmax(0, 1fr) auto;
-  grid-template-areas: "k k" "t t" "d a";
-  align-items: end;
-  gap: 0 clamp(2rem, 5vw, 5rem);
-  padding: 0 var(--pad);
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-template-rows: repeat(12, minmax(0, 1fr));
+  gap: .75rem;
+  height: min(78svh, 720px);
 }
-.hero-copy .kicker { grid-area: k; margin-bottom: 1.5rem; }
-.hero h1 { grid-area: t; font-size: clamp(2.8rem, 6.2vw, 6rem); max-width: 16ch; }
-.hero-desc { grid-area: d; font-size: clamp(1rem, 1.3vw, 1.15rem); color: rgba(244, 239, 231, .72); max-width: 36ch; margin: 1.75rem 0 0; }
-.hero-actions { grid-area: a; display: flex; flex-wrap: wrap; gap: .75rem; align-self: end; }
-.reel { display: flex; flex-direction: column; gap: .75rem; }
-.reel-row { overflow: hidden; }
-.reel-track {
-  display: flex; gap: .75rem; width: max-content;
-  animation: reel 90s linear infinite;
+.tile { position: relative; overflow: hidden; border-radius: 4px; background: var(--ink-3); --d: 0s; }
+.t1 { grid-area: 1 / 1 / 9 / 8; }
+.t2 { grid-area: 1 / 8 / 6 / 13; --d: -1.6s; }
+.t3 { grid-area: 6 / 8 / 13 / 13; --d: -3.2s; }
+.t4 { grid-area: 9 / 1 / 13 / 5; --d: -4.8s; }
+.t5 { grid-area: 9 / 5 / 13 / 8; --d: -6.4s; }
+.tile img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  opacity: 0;
+  animation: xfade 15s var(--d) infinite;
 }
-.row-b .reel-track { animation-direction: reverse; animation-duration: 110s; }
-.reel:hover .reel-track { animation-play-state: paused; }
-.reel-track img {
-  height: clamp(140px, 20vh, 230px); width: auto;
-  object-fit: cover;
-  border-radius: 3px;
+.tile img:first-child { opacity: 1; }
+.tile img:nth-child(2) { animation-delay: calc(var(--d) - 10s); }
+.tile img:nth-child(3) { animation-delay: calc(var(--d) - 5s); }
+@keyframes xfade {
+  0%   { opacity: 1; transform: scale(1.06); }
+  30%  { opacity: 1; }
+  36%  { opacity: 0; transform: scale(1); }
+  94%  { opacity: 0; transform: scale(1.06); }
+  100% { opacity: 1; transform: scale(1.06); }
 }
-@keyframes reel { to { transform: translateX(-50%); } }
 
 .scroll-cue { display: none !important;
   position: absolute; right: var(--pad); bottom: 2.5rem;
@@ -324,8 +333,8 @@ section { scroll-margin-top: 4rem; }
   }
   .nav.is-open { opacity: 1; pointer-events: auto; }
   .nav-cta { font: 600 1rem/1 var(--sans); padding: .9rem 1.6rem; margin-top: 1rem; }
-  .hero-copy { grid-template-columns: 1fr; grid-template-areas: "k" "t" "d" "a"; }
-  .hero-actions { margin-top: 1.5rem; }
+  .hero { grid-template-columns: 1fr; min-height: 0; }
+  .collage { height: 108vw; max-height: 640px; }
   .about { grid-template-columns: 1fr; }
   .about-photo::before { inset: .8rem -.6rem -.8rem .8rem; }
   .scroll-cue { display: none; }
@@ -353,6 +362,6 @@ section { scroll-margin-top: 4rem; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
-  .reel-track { animation: none; }
+  .tile img { animation: none; }
   .reveal { opacity: 1; transform: none; }
 }
