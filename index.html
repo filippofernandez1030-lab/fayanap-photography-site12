@@ -3,282 +3,225 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fayanap Photography | Fotografía profesional en Santo Domingo</title>
-<meta name="description" content="Fotografía profesional en Santo Domingo: deportivas, TV y radio, gastronómicas, eventos e infantes. Imágenes auténticas, elegantes y llenas de emociones reales.">
-<meta name="theme-color" content="#0e0d0c">
+<title>Fayanap Photography | Portafolio</title>
+<meta name="description" content="Portafolio de Fayanap Photography, fotografía profesional en Santo Domingo: deportivas, TV y radio, gastronomía, eventos e infantes.">
+<meta name="theme-color" content="#f5f3ef">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Fayanap Photography">
-<meta property="og:description" content="Capturo momentos que cuentan historias. Fotografía profesional en Santo Domingo.">
-<meta property="og:image" content="https://fayanap.com/images/hero-bg-6-sm.jpg">
+<meta property="og:title" content="Fayanap Photography — Portafolio">
+<meta property="og:description" content="Fotografía profesional en Santo Domingo.">
+<meta property="og:image" content="https://fayanap.com/images/thumbs/deportivas-09.jpg">
 <meta property="og:url" content="https://fayanap.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<header class="site-header" id="siteHeader">
-  <a href="#inicio" class="brand" aria-label="Fayanap Photography, inicio">
-    <span class="brand-mark">fp</span>
-    <span class="brand-name">Fayanap<small>Photography</small></span>
-  </a>
-  <nav class="nav" id="nav" aria-label="Principal">
-    <a href="#trabajo">Especialidades</a>
-    <a href="#portafolio">Portafolio</a>
-    <a href="#sobre-mi">Sobre mí</a>
-    <a href="#contacto" class="nav-cta">Reserva tu sesión</a>
-  </nav>
-  <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
-</header>
-
-<main>
-<!-- PORTADA: rollo de película -->
-<section class="hero" id="inicio">
-  <div class="collage" aria-label="Algunas fotos del portafolio">
-    <div class="tile t1"><img src="images/thumbs/deportivas-09.jpg" alt="Fotografía deportiva de motorsport y karting" decoding="async"><img src="images/thumbs/tv-radio-06.jpg" alt="" aria-hidden="true" decoding="async"><img src="images/thumbs/gastronomica-01.jpg" alt="" aria-hidden="true" decoding="async"></div>
-    <div class="tile t2"><img src="images/thumbs/infantes-01.jpg" alt="Sesión fotográfica infantil" decoding="async"><img src="images/thumbs/deportivas-08.jpg" alt="" aria-hidden="true" decoding="async"><img src="images/thumbs/tv-radio-09.jpg" alt="" aria-hidden="true" decoding="async"></div>
-    <div class="tile t3"><img src="images/thumbs/empresariales-02.jpg" alt="Fotografía profesional de eventos" decoding="async"><img src="images/thumbs/gastronomica-03.jpg" alt="" aria-hidden="true" decoding="async"><img src="images/thumbs/deportivas-01.jpg" alt="" aria-hidden="true" decoding="async"></div>
-    <div class="tile t4"><img src="images/thumbs/tv-radio-03.jpg" alt="Cobertura de programas de televisión y radio" decoding="async"><img src="images/thumbs/infantes-02.jpg" alt="" aria-hidden="true" decoding="async"><img src="images/thumbs/empresariales-04.jpg" alt="" aria-hidden="true" decoding="async"></div>
-    <div class="tile t5"><img src="images/thumbs/gastronomica-02.jpg" alt="Fotografía gastronómica profesional" decoding="async"><img src="images/thumbs/tv-radio-04.jpg" alt="" aria-hidden="true" decoding="async"><img src="images/thumbs/deportivas-10.jpg" alt="" aria-hidden="true" decoding="async"></div>
+<aside class="side" id="side">
+  <div class="side-top">
+    <a href="#trabajo" class="brand" data-filter-link="all">
+      <span class="brand-name">Fayanap</span>
+      <span class="brand-sub">Photography</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="sideNav">Menú</button>
   </div>
-  <div class="hero-copy">
-    <p class="kicker">Fotografía profesional · Santo Domingo</p>
-    <h1>Capturo momentos que <em>cuentan historias.</em></h1>
-    <p class="hero-desc">Imágenes auténticas, elegantes y llenas de emociones reales.</p>
-    <div class="hero-actions">
-      <a href="#portafolio" class="btn btn-solid">Ver portafolio</a>
-      <a href="https://wa.me/18297751234" class="btn btn-line" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
+  <nav class="side-nav" id="sideNav" aria-label="Principal">
+    <p class="side-label">Trabajo</p>
+    <ul class="cats">
+        <li><button class="cat is-active" data-filter="all" aria-pressed="true">Todo<span>31</span></button></li>
+        <li><button class="cat" data-filter="deportivas" aria-pressed="false">Deportivas<span>9</span></button></li>
+        <li><button class="cat" data-filter="tv-radio" aria-pressed="false">TV y Radio<span>10</span></button></li>
+        <li><button class="cat" data-filter="gastronomica" aria-pressed="false">Gastronomía<span>5</span></button></li>
+        <li><button class="cat" data-filter="eventos" aria-pressed="false">Eventos<span>4</span></button></li>
+        <li><button class="cat" data-filter="infantes" aria-pressed="false">Infantes<span>3</span></button></li>
+    </ul>
+    <ul class="pages">
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <div class="side-foot">
+      <a href="https://wa.me/18297751234" class="book" target="_blank" rel="noopener">Reservar sesión</a>
+      <a href="tel:+18297751234">829-775-1234</a>
+      <a href="mailto:Photoeditionfg@gmail.com">Photoeditionfg@gmail.com</a>
+      <span>Santo Domingo, RD</span>
     </div>
-  </div>
-</section>
+  </nav>
+</aside>
 
-<!-- ESPECIALIDADES -->
-<section class="chapters" id="trabajo">
-  <div class="section-head">
-    <p class="kicker">Mis especialidades</p>
-    <h2>Cada historia merece <em>su estilo.</em></h2>
-  </div>
-  <div class="chapter-grid">
-      <a class="chapter" href="#portafolio" data-filter="deportivas">
-        <img src="images/thumbs/deportivas.jpg" width="640" height="960" alt="Piloto de karting en plena carrera" loading="lazy" decoding="async">
-        <span class="chapter-num">01</span>
-        <span class="chapter-body"><strong>Deportivas</strong><span>Acción, energía y pasión en cada toma.</span><em>Ver fotos →</em></span>
-      </a>
-      <a class="chapter" href="#portafolio" data-filter="tv-radio">
-        <img src="images/thumbs/tv-radio.jpg" width="640" height="426" alt="Presentadoras en cabina de radio durante transmisión en vivo" loading="lazy" decoding="async">
-        <span class="chapter-num">02</span>
-        <span class="chapter-body"><strong>TV y Radio</strong><span>Cobertura profesional en estudios y eventos.</span><em>Ver fotos →</em></span>
-      </a>
-      <a class="chapter" href="#portafolio" data-filter="gastronomica">
-        <img src="images/thumbs/gastronomica.jpg" width="640" height="426" alt="Fotografía gastronómica de hamburguesa gourmet" loading="lazy" decoding="async">
-        <span class="chapter-num">03</span>
-        <span class="chapter-body"><strong>Gastronómicas</strong><span>Resalto los sabores y detalles únicos.</span><em>Ver fotos →</em></span>
-      </a>
-      <a class="chapter" href="#portafolio" data-filter="eventos">
-        <img src="images/thumbs/empresariales.jpg" width="640" height="960" alt="Cobertura fotográfica de un evento corporativo" loading="lazy" decoding="async">
-        <span class="chapter-num">04</span>
-        <span class="chapter-body"><strong>Eventos</strong><span>Profesionalismo en cada detalle del evento.</span><em>Ver fotos →</em></span>
-      </a>
-      <a class="chapter" href="#portafolio" data-filter="infantes">
-        <img src="images/thumbs/infantes.jpg" width="640" height="480" alt="Sesión fotográfica infantil con decoración de cumpleaños" loading="lazy" decoding="async">
-        <span class="chapter-num">05</span>
-        <span class="chapter-body"><strong>Infantes</strong><span>Ternura y alegría en cada sesión.</span><em>Ver fotos →</em></span>
-      </a>
-  </div>
-</section>
-
-<!-- PORTAFOLIO -->
-<section class="portfolio" id="portafolio">
-  <div class="section-head">
-    <p class="kicker">Portafolio</p>
-    <h2>Mi trabajo <em>habla por sí mismo.</em></h2>
-    <p class="section-desc">Una selección real de mis sesiones. Toca una foto para verla en grande.</p>
-  </div>
-  <div class="filters" role="group" aria-label="Filtrar el portafolio">
-    <button class="filter is-active" data-filter="all" aria-pressed="true">Todas <sup>31</sup></button>
-    <button class="filter" data-filter="deportivas" aria-pressed="false">Deportivas <sup>9</sup></button><button class="filter" data-filter="tv-radio" aria-pressed="false">TV y Radio <sup>10</sup></button><button class="filter" data-filter="gastronomica" aria-pressed="false">Gastronómicas <sup>5</sup></button><button class="filter" data-filter="eventos" aria-pressed="false">Eventos <sup>4</sup></button><button class="filter" data-filter="infantes" aria-pressed="false">Infantes <sup>3</sup></button>
-  </div>
-  <div class="masonry" id="masonry">
+<main class="main">
+  <section id="trabajo" class="work">
+    <header class="work-head">
+      <h1>Fotografía profesional en Santo Domingo.</h1>
+      <p id="workTitle" aria-live="polite">Todo el trabajo · <span>31 fotos</span></p>
+    </header>
+    <div class="grid" id="grid">
       <figure class="shot" data-category="deportivas" data-full="images/gallery/deportivas-09.jpg">
-        <img src="images/thumbs/deportivas-09.jpg" width="640" height="960" alt="Fotografía deportiva de motorsport y karting" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 01</span><span>Deportivas</span></figcaption>
+        <img src="images/thumbs/deportivas-09.jpg" width="640" height="960" alt="Fotografía deportiva de motorsport y karting" loading="eager" decoding="async">
+        <figcaption><span>Deportivas</span><span>01</span></figcaption>
       </figure>
       <figure class="shot" data-category="tv-radio" data-full="images/gallery/tv-radio-06.jpg">
-        <img src="images/thumbs/tv-radio-06.jpg" width="640" height="960" alt="Cobertura de programas de televisión y radio" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 02</span><span>TV y Radio</span></figcaption>
+        <img src="images/thumbs/tv-radio-06.jpg" width="640" height="960" alt="Cobertura de programas de televisión y radio" loading="eager" decoding="async">
+        <figcaption><span>TV y Radio</span><span>02</span></figcaption>
       </figure>
       <figure class="shot" data-category="gastronomica" data-full="images/gallery/gastronomica-01.jpg">
-        <img src="images/thumbs/gastronomica-01.jpg" width="640" height="960" alt="Fotografía gastronómica profesional" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 03</span><span>Gastronómicas</span></figcaption>
+        <img src="images/thumbs/gastronomica-01.jpg" width="640" height="960" alt="Fotografía gastronómica profesional" loading="eager" decoding="async">
+        <figcaption><span>Gastronomía</span><span>03</span></figcaption>
       </figure>
       <figure class="shot" data-category="infantes" data-full="images/gallery/infantes-01.jpg">
-        <img src="images/thumbs/infantes-01.jpg" width="640" height="471" alt="Sesión fotográfica infantil" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 04</span><span>Infantes</span></figcaption>
+        <img src="images/thumbs/infantes-01.jpg" width="640" height="471" alt="Sesión fotográfica infantil" loading="eager" decoding="async">
+        <figcaption><span>Infantes</span><span>04</span></figcaption>
       </figure>
       <figure class="shot" data-category="deportivas" data-full="images/gallery/deportivas-08.jpg">
-        <img src="images/thumbs/deportivas-08.jpg" width="640" height="960" alt="Fotografía deportiva de motorsport y karting" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 05</span><span>Deportivas</span></figcaption>
+        <img src="images/thumbs/deportivas-08.jpg" width="640" height="960" alt="Fotografía deportiva de motorsport y karting" loading="eager" decoding="async">
+        <figcaption><span>Deportivas</span><span>05</span></figcaption>
       </figure>
       <figure class="shot" data-category="eventos" data-full="images/gallery/empresariales-02.jpg">
-        <img src="images/thumbs/empresariales-02.jpg" width="640" height="960" alt="Fotografía profesional de eventos" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 06</span><span>Eventos</span></figcaption>
+        <img src="images/thumbs/empresariales-02.jpg" width="640" height="960" alt="Fotografía profesional de eventos" loading="eager" decoding="async">
+        <figcaption><span>Eventos</span><span>06</span></figcaption>
       </figure>
       <figure class="shot" data-category="tv-radio" data-full="images/gallery/tv-radio-09.jpg">
         <img src="images/thumbs/tv-radio-09.jpg" width="640" height="960" alt="Cobertura de programas de televisión y radio" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 07</span><span>TV y Radio</span></figcaption>
+        <figcaption><span>TV y Radio</span><span>07</span></figcaption>
       </figure>
       <figure class="shot" data-category="deportivas" data-full="images/gallery/deportivas-01.jpg">
         <img src="images/thumbs/deportivas-01.jpg" width="640" height="640" alt="Fotografía deportiva de motorsport y karting" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 08</span><span>Deportivas</span></figcaption>
+        <figcaption><span>Deportivas</span><span>08</span></figcaption>
       </figure>
       <figure class="shot" data-category="gastronomica" data-full="images/gallery/gastronomica-03.jpg">
         <img src="images/thumbs/gastronomica-03.jpg" width="640" height="960" alt="Fotografía gastronómica profesional" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 09</span><span>Gastronómicas</span></figcaption>
+        <figcaption><span>Gastronomía</span><span>09</span></figcaption>
       </figure>
       <figure class="shot" data-category="tv-radio" data-full="images/gallery/tv-radio-03.jpg">
         <img src="images/thumbs/tv-radio-03.jpg" width="640" height="426" alt="Cobertura de programas de televisión y radio" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 10</span><span>TV y Radio</span></figcaption>
+        <figcaption><span>TV y Radio</span><span>10</span></figcaption>
       </figure>
       <figure class="shot" data-category="eventos" data-full="images/gallery/empresariales-04.jpg">
         <img src="images/thumbs/empresariales-04.jpg" width="640" height="960" alt="Fotografía profesional de eventos" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 11</span><span>Eventos</span></figcaption>
+        <figcaption><span>Eventos</span><span>11</span></figcaption>
       </figure>
       <figure class="shot" data-category="deportivas" data-full="images/gallery/deportivas-10.jpg">
         <img src="images/thumbs/deportivas-10.jpg" width="640" height="960" alt="Fotografía deportiva de motorsport y karting" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 12</span><span>Deportivas</span></figcaption>
+        <figcaption><span>Deportivas</span><span>12</span></figcaption>
       </figure>
       <figure class="shot" data-category="infantes" data-full="images/gallery/infantes-02.jpg">
         <img src="images/thumbs/infantes-02.jpg" width="640" height="480" alt="Sesión fotográfica infantil" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 13</span><span>Infantes</span></figcaption>
+        <figcaption><span>Infantes</span><span>13</span></figcaption>
       </figure>
       <figure class="shot" data-category="tv-radio" data-full="images/gallery/tv-radio-04.jpg">
         <img src="images/thumbs/tv-radio-04.jpg" width="640" height="960" alt="Cobertura de programas de televisión y radio" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 14</span><span>TV y Radio</span></figcaption>
+        <figcaption><span>TV y Radio</span><span>14</span></figcaption>
       </figure>
       <figure class="shot" data-category="gastronomica" data-full="images/gallery/gastronomica-02.jpg">
         <img src="images/thumbs/gastronomica-02.jpg" width="640" height="426" alt="Fotografía gastronómica profesional" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 15</span><span>Gastronómicas</span></figcaption>
+        <figcaption><span>Gastronomía</span><span>15</span></figcaption>
       </figure>
       <figure class="shot" data-category="deportivas" data-full="images/gallery/deportivas-03.jpg">
         <img src="images/thumbs/deportivas-03.jpg" width="640" height="960" alt="Fotografía deportiva de motorsport y karting" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 16</span><span>Deportivas</span></figcaption>
+        <figcaption><span>Deportivas</span><span>16</span></figcaption>
       </figure>
       <figure class="shot" data-category="tv-radio" data-full="images/gallery/tv-radio-10.jpg">
         <img src="images/thumbs/tv-radio-10.jpg" width="640" height="960" alt="Cobertura de programas de televisión y radio" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 17</span><span>TV y Radio</span></figcaption>
+        <figcaption><span>TV y Radio</span><span>17</span></figcaption>
       </figure>
       <figure class="shot" data-category="eventos" data-full="images/gallery/empresariales-03.jpg">
         <img src="images/thumbs/empresariales-03.jpg" width="640" height="960" alt="Fotografía profesional de eventos" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 18</span><span>Eventos</span></figcaption>
+        <figcaption><span>Eventos</span><span>18</span></figcaption>
       </figure>
       <figure class="shot" data-category="deportivas" data-full="images/gallery/deportivas-12.jpg">
         <img src="images/thumbs/deportivas-12.jpg" width="640" height="960" alt="Fotografía deportiva de motorsport y karting" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 19</span><span>Deportivas</span></figcaption>
+        <figcaption><span>Deportivas</span><span>19</span></figcaption>
       </figure>
       <figure class="shot" data-category="gastronomica" data-full="images/gallery/gastronomica-05.jpg">
         <img src="images/thumbs/gastronomica-05.jpg" width="640" height="960" alt="Fotografía gastronómica profesional" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 20</span><span>Gastronómicas</span></figcaption>
+        <figcaption><span>Gastronomía</span><span>20</span></figcaption>
       </figure>
       <figure class="shot" data-category="tv-radio" data-full="images/gallery/tv-radio-01.jpg">
         <img src="images/thumbs/tv-radio-01.jpg" width="640" height="960" alt="Cobertura de programas de televisión y radio" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 21</span><span>TV y Radio</span></figcaption>
+        <figcaption><span>TV y Radio</span><span>21</span></figcaption>
       </figure>
       <figure class="shot" data-category="deportivas" data-full="images/gallery/deportivas-04.jpg">
         <img src="images/thumbs/deportivas-04.jpg" width="640" height="640" alt="Fotografía deportiva de motorsport y karting" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 22</span><span>Deportivas</span></figcaption>
+        <figcaption><span>Deportivas</span><span>22</span></figcaption>
       </figure>
       <figure class="shot" data-category="infantes" data-full="images/gallery/infantes-03.jpg">
         <img src="images/thumbs/infantes-03.jpg" width="640" height="480" alt="Sesión fotográfica infantil" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 23</span><span>Infantes</span></figcaption>
+        <figcaption><span>Infantes</span><span>23</span></figcaption>
       </figure>
       <figure class="shot" data-category="tv-radio" data-full="images/gallery/tv-radio-07.jpg">
         <img src="images/thumbs/tv-radio-07.jpg" width="640" height="960" alt="Cobertura de programas de televisión y radio" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 24</span><span>TV y Radio</span></figcaption>
+        <figcaption><span>TV y Radio</span><span>24</span></figcaption>
       </figure>
       <figure class="shot" data-category="eventos" data-full="images/gallery/empresariales-01.jpg">
         <img src="images/thumbs/empresariales-01.jpg" width="640" height="426" alt="Fotografía profesional de eventos" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 25</span><span>Eventos</span></figcaption>
+        <figcaption><span>Eventos</span><span>25</span></figcaption>
       </figure>
       <figure class="shot" data-category="deportivas" data-full="images/gallery/deportivas-11.jpg">
         <img src="images/thumbs/deportivas-11.jpg" width="640" height="959" alt="Fotografía deportiva de motorsport y karting" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 26</span><span>Deportivas</span></figcaption>
+        <figcaption><span>Deportivas</span><span>26</span></figcaption>
       </figure>
       <figure class="shot" data-category="gastronomica" data-full="images/gallery/gastronomica-04.jpg">
         <img src="images/thumbs/gastronomica-04.jpg" width="640" height="426" alt="Fotografía gastronómica profesional" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 27</span><span>Gastronómicas</span></figcaption>
+        <figcaption><span>Gastronomía</span><span>27</span></figcaption>
       </figure>
       <figure class="shot" data-category="tv-radio" data-full="images/gallery/tv-radio-08.jpg">
         <img src="images/thumbs/tv-radio-08.jpg" width="640" height="426" alt="Cobertura de programas de televisión y radio" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 28</span><span>TV y Radio</span></figcaption>
+        <figcaption><span>TV y Radio</span><span>28</span></figcaption>
       </figure>
       <figure class="shot" data-category="deportivas" data-full="images/gallery/deportivas-07.jpg">
         <img src="images/thumbs/deportivas-07.jpg" width="640" height="426" alt="Fotografía deportiva de motorsport y karting" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 29</span><span>Deportivas</span></figcaption>
+        <figcaption><span>Deportivas</span><span>29</span></figcaption>
       </figure>
       <figure class="shot" data-category="tv-radio" data-full="images/gallery/tv-radio-11.jpg">
         <img src="images/thumbs/tv-radio-11.jpg" width="640" height="960" alt="Cobertura de programas de televisión y radio" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 30</span><span>TV y Radio</span></figcaption>
+        <figcaption><span>TV y Radio</span><span>30</span></figcaption>
       </figure>
       <figure class="shot" data-category="tv-radio" data-full="images/gallery/tv-radio-05.jpg">
         <img src="images/thumbs/tv-radio-05.jpg" width="640" height="426" alt="Cobertura de programas de televisión y radio" loading="lazy" decoding="async">
-        <figcaption><span class="shot-num">Nº 31</span><span>TV y Radio</span></figcaption>
+        <figcaption><span>TV y Radio</span><span>31</span></figcaption>
       </figure>
-  </div>
-</section>
-
-<!-- SOBRE MÍ -->
-<section class="about" id="sobre-mi">
-  <div class="about-photo">
-    <img src="images/sobre-mi.jpg" width="1400" height="932" alt="Fotógrafa de Fayanap Photography sonriendo al aire libre" loading="lazy" decoding="async">
-  </div>
-  <div class="about-copy">
-    <p class="kicker">Sobre mí</p>
-    <h2>Más que fotos, <em>recuerdos para siempre.</em></h2>
-    <p>Soy fotógrafa profesional apasionada por capturar la esencia de cada momento. Mi enfoque combina creatividad, técnica y sensibilidad para contar historias a través de imágenes auténticas y atemporales.</p>
-    <ul class="values">
-      <li><strong>Creatividad</strong><span>Ideas originales para cada proyecto.</span></li>
-      <li><strong>Experiencia</strong><span>Años capturando momentos únicos.</span></li>
-      <li><strong>Pasión</strong><span>Cada foto es hecha con amor.</span></li>
-    </ul>
-    <div class="stats">
-      <div><strong>5</strong><span>especialidades</span></div>
-      <div><strong>+30</strong><span>sesiones reales</span></div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- CONTACTO -->
-<section class="contact" id="contacto">
-  <img class="contact-bg" src="images/thumbs/hero-bg-6-sm.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async">
-  <div class="contact-inner">
-    <p class="kicker">¿Hablemos?</p>
-    <h2>Cuéntame tu idea y <em>la hacemos foto.</em></h2>
-    <a href="https://wa.me/18297751234" class="btn btn-solid btn-big" target="_blank" rel="noopener">Reserva tu sesión por WhatsApp</a>
-    <ul class="contact-list">
-      <li><span>Teléfono</span><a href="tel:+18297751234">829-775-1234</a></li>
-      <li><span>Correo</span><a href="mailto:Photoeditionfg@gmail.com">Photoeditionfg@gmail.com</a></li>
-      <li><span>Estudio</span>Santo Domingo, República Dominicana</li>
-    </ul>
-  </div>
-</section>
+  <section id="sobre-mi" class="about">
+    <img src="images/sobre-mi.jpg" width="1400" height="932" alt="Fotógrafa de Fayanap Photography sonriendo al aire libre" loading="lazy" decoding="async">
+    <div class="about-text">
+      <p class="label">Sobre mí</p>
+      <h2>Capturo momentos que cuentan historias.</h2>
+      <p>Soy fotógrafa profesional apasionada por capturar la esencia de cada momento. Mi enfoque combina creatividad, técnica y sensibilidad para contar historias a través de imágenes auténticas y atemporales.</p>
+      <dl class="facts">
+        <div><dt>Especialidades</dt><dd>Deportivas, TV y radio, gastronomía, eventos e infantes</dd></div>
+        <div><dt>Sesiones</dt><dd>Más de 30 sesiones reales</dd></div>
+        <div><dt>Base</dt><dd>Santo Domingo, República Dominicana</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="contacto" class="contact">
+    <p class="label">Contacto</p>
+    <h2>¿Tienes un proyecto en mente?</h2>
+    <p class="contact-lead">Escríbeme y conversamos sobre tu sesión.</p>
+    <div class="contact-links">
+      <a href="https://wa.me/18297751234" class="book book-big" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      <a href="mailto:Photoeditionfg@gmail.com" class="link">Photoeditionfg@gmail.com</a>
+      <a href="tel:+18297751234" class="link">829-775-1234</a>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span>© <span id="year">2026</span> Fayanap Photography</span>
+    <a href="#trabajo">Arriba ↑</a>
+  </footer>
 </main>
 
-<footer class="site-footer">
-  <span class="brand-mark">fp</span>
-  <p>© <span id="year">2026</span> Fayanap Photography. Todos los derechos reservados.</p>
-  <a href="#inicio">Volver arriba ↑</a>
-</footer>
-
-<!-- VISOR -->
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden>
-  <button class="lb-close" id="lbClose" aria-label="Cerrar">×</button>
-  <button class="lb-arrow lb-prev" id="lbPrev" aria-label="Foto anterior">‹</button>
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Cerrar">Cerrar</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Foto anterior">←</button>
   <figure class="lb-figure">
-    <img id="lbImg" src="" alt="">
+    <img id="lbImg" alt="">
     <figcaption id="lbCaption"></figcaption>
   </figure>
-  <button class="lb-arrow lb-next" id="lbNext" aria-label="Foto siguiente">›</button>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Foto siguiente">→</button>
 </div>
 
 <script src="script.js"></script>
