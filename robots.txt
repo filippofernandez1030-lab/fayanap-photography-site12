@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /colorido/
+
+Sitemap: https://fayanap.com/sitemap.xml
